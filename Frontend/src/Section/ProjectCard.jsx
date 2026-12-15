@@ -31,10 +31,10 @@ const ProjectCard = ({ project, onClick }) => (
             {project.title}
         </span>
         <span className="mb-4 block text-sm text-secondary-light dark:text-secondary-dark">
-            {project.description}
+            {project.description.split(" ").slice(0, 20).join(" ") + "..."}
         </span>
         <span className="mt-auto flex flex-wrap gap-1.5">
-            {project.technologies.map((technology) => (
+            {project.technologies.slice(0,6).map((technology) => (
                 <span className="tag" key={technology}>
                     {technology}
                 </span>
